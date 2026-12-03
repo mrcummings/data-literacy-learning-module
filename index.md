@@ -3,19 +3,23 @@ title: Home
 layout: page
 ---
 
-# Bootstrap Workshop Template!
+# Data Literacy Learning Module
 
-{% include figure.html img="uidaho-workshop.jpg" alt="intro image here" caption="Library workshop" width="75%" %}
+Data literacy is not about becoming an analyst.
+It is about asking better questions and making better-informed decisions.
 
-A minimal Jekyll theme with Bootstrap for creating workshop websites.
+This module walks through the basics of working with data in community and civic settings:
 
-*Add your workshop abstract here!*
+1. **Ask a question** that data can help answer.
+2. **Understand what data is** and how it is organized.
+3. **Find existing data** and judge whether a source is trustworthy.
+4. **Collect your own data** when what you need does not exist yet, and check its quality.
 
-Learn how to create a super quick easy website for a workshop by writing a few markdown files! 
-Host it for free on GitHub with gh-pages, and share!
-Fun!
+## Before You Begin
 
-*See also:* [workshop-template](https://evanwill.github.io/workshop-template/), original minimal version.
+- No software or accounts are required. Everything in this module can be done in a web browser.
+- Have a way to take notes (paper or a document). In the first section you will write down one real question from your own work, and you will return to it throughout the module.
+- Each section includes a short activity. Work through the sections in order, using the navigation at the top and bottom of each page.
 
 {% include toc.html %}
 
